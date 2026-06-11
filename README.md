@@ -1,4 +1,4 @@
-# BitSteel — BIP39 不锈钢板助记词存储 原创者--BitSteel 于2026/6/2日
+# BitSteel — BIP39 不锈钢板助记词存储 原创者--BitSteel(CoreChain) 于2026/6/2日
 
 > 使用 8421 BCD 打孔编码，将 BIP39 助记词永久刻入不锈钢板，支持个人信息偏移加密。
 
